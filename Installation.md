@@ -1,0 +1,3 @@
+Installation is easy enough, just `git clone https://github.com/xboxone08/MCDPI.git <local-directory>` with `<local directory>` being replaced with the local directory you want to clone it into (default is current directory) on your Raspberry Pi* loaded with Raspberry Pi OS Buster.
+
+###### *You might be able to get it running on Raspberry Juice (Bukkit/Spigot/Paper plugin) or Raspberry Jam (Forge plugin).
